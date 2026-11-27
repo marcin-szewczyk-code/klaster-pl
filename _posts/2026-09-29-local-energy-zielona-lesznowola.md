@@ -7,6 +7,13 @@ pin: false
 
 29 września 2026 r. w ramach programu „Zielona Lesznowola” odbyło się spotkanie poświęcone lokalnej energii i bezpieczeństwu energetycznemu. Program stanowi część finansowanego ze środków Krajowego Planu Odbudowy (KPO) projektu „Poprawa efektywności energetycznej budynków oświatowych w Gminie Lesznowola”.
 
+> **Powiązane materiały**<br>
+>
+> 👉 <i class="fa-solid fa-video"></i> Nagranie i transkrypcja: [**zobacz materiały**](/posts/local-energy-zielona-lesznowola-video/).
+>
+{: .prompt-tip }
+
+
 W panelu dyskusyjnym **„Lokalna energia jako fundament bezpieczeństwa i rozwoju”** uczestniczył **dr inż. Tadeusz Daszczyński**, kierownik projektu **KLASTER+**.
 
 W dyskusji udział wzięli także:
