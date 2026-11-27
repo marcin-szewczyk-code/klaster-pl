@@ -11,7 +11,7 @@ Publikujemy nagranie panelu dyskusyjnego **„Lokalna energia jako wspólny proj
 >
 > 👉 <i class="fa-solid fa-newspaper"></i> Informacja o wydarzeniu: [**zobacz wpis**](/posts/local-energy-zielona-lesznowola/).
 >
-> 👉 <i class="fa-brands fa-youtube" style="color: #ff0000;"></i> Kanał YouTube projektu: **@KlasterPlus**.
+> 👉 <i class="fa-brands fa-youtube" style="color: #ff0000;"></i> Kanał YouTube projektu: [**@KlasterPlus**](https://www.youtube.com/@KlasterPlus).
 {: .prompt-tip }
 
 Źródło nagrania: Gmina Lesznowola – program „Zielona Lesznowola”.
